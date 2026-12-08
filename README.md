@@ -61,8 +61,9 @@ I actively participate in national and intra- and inter-university programming c
 
 | Competition | Organizer | Team | Achievement | Date |
 |-------------|-----------|------|-------------|------|
-| BU IUPC'26 | Programming Club BUCSE | - | 🥉 13th | Feb 2026 |
 | ICPC Preli | National | BU_Titans | 🥉 | Nov 2025 |
+| BU IUPC'26 | Programming Club BUCSE | Individual | 🥉 13th | Feb 2026 |
+| ICPC Preli | National | BU_Flames | 🥉 [288th]([url](https://icpc-dhaka-2026-preli-standings.netlify.app/)) | Oct 2026 |
 
 </div>
 
