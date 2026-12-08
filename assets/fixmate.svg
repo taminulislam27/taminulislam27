@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="FixMate: Book repairs for devices and home appliances.">
+<style>.b{stroke-dasharray:220 1136;animation:run 6s linear infinite}@keyframes run{to{stroke-dashoffset:-1356}}.d{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="474" height="214" rx="16" fill="#0f2027" stroke="#2c5364" stroke-width="2"/>
+<rect class="b" x="3" y="3" width="474" height="214" rx="16" fill="none" stroke="#4fd1c5" stroke-width="3"/>
+<g font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<text x="28" y="54" font-size="28" font-weight="700" fill="#ffffff">FixMate</text>
+<circle class="d" cx="396" cy="45" r="5" fill="#4fd1c5"/><text x="409" y="50" font-size="15" fill="#4fd1c5">Live</text>
+<text x="28" y="99" font-size="17" fill="#cbd5e1">Book repairs for devices and</text>
+<text x="28" y="125" font-size="17" fill="#cbd5e1">home appliances.</text>
+<text x="28" y="184" font-size="15" fill="#4fd1c5">Next.js · Express · MongoDB · Stripe</text>
+</g></svg>

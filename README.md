@@ -1,200 +1,121 @@
+<div align="center">
 
-<!-- ===== BANNER ===== --> 
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Taminul%20Islam&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=CSE%20Student%20%7C%20Web%20Developer%20%7C%20Competitive%20Programmer&descSize=18&descAlignY=60&stroke=4fd1c5&strokeWidth=1" alt="Taminul Islam banner" /> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4FD1C5&center=true&vCenter=true&width=600&lines=Building+with+Next.js+%26+TypeScript;Solving+problems+in+C%2FC%2B%2B;Always+learning%2C+always+shipping" alt="Typing animation" /> </p> 
+<img src="./assets/header.svg" width="100%" alt="Taminul Islam, MERN stack developer and competitive programmer" />
 
-## 🧑‍💻 About Me
+<a href="https://linkedin.com/in/md-taminul-islam-bu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:taminulislam27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://x.com/Md_taminul"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://medium.com/@taminulislam27"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://facebook.com/taminul.islam.50"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
-I'm a Computer Science & Engineering student at the University of Barishal. I love problem-solving in C/C++, building clean and responsive web apps with Next.js, and helping other students grow in tech. I'm always learning, and I enjoy turning ideas into real projects.
+</div>
 
-## 🚀 What I'm Doing Right Now
+## 👨‍💻 About Me
 
-- 🔭 Building **StudioSpace**, a peer-to-peer creative studio booking platform (Next.js + Express + MongoDB)
-- 🛒 Working on **BazarDor**, a grocery price tracker built with Next.js
-- 🌱 Exploring **Next.js** and full-stack development in depth
-- 🌐 Planning my personal portfolio website
-- 🧠 Practicing Data Structures & Algorithms on Codeforces, CodeChef and LeetCode
+I'm a Computer Science & Engineering student at the **University of Barishal**. I build responsive full-stack web apps with the **MERN stack and Next.js**, solve problems in **C/C++**, and help other students grow in tech.
 
+## 🚀 Featured Projects
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/taminul.islam.50) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/taminuli502) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/md-taminul-islam-bu) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@taminulislam27) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Taminul-Islam) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/25040396) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Md_taminul) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:taminulislam27@gmail.com) 
+<div align="center">
+<a href="https://fixmate-client-pink.vercel.app/"><img src="./assets/fixmate.svg" width="49%" alt="FixMate live site" /></a>
+<a href="https://studiospace-client-liard.vercel.app/"><img src="./assets/studiospace.svg" width="49%" alt="StudioSpace live site" /></a>
+</div>
 
-## 💻 Tech Stack:
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c" /> <br>
-  <img src="https://skillicons.dev/icons?i=html,css,ts" /> <br>
-  <img src="https://skillicons.dev/icons?i=js,python,kotlin,cloudflare,gcp" /> <br>
-  <img src="https://skillicons.dev/icons?i=netlify,vercel,tailwind,wordpress,github" /> <br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb" /> <br>
-  <img src="https://skillicons.dev/icons?i=git,mysql,unity" /> <br>
-  <img src="https://skillicons.dev/icons?i=cpp" /> <br>
-</p>
+| Project | Highlights | Links |
+|:--|:--|:--|
+| **FixMate** | Service booking, Stripe payments, ratings and reviews, job timeline tracker | [Live](https://fixmate-client-pink.vercel.app/) · [Code](https://github.com/taminulislam27/fixmate-client) |
+| **StudioSpace** | JWT in HTTP-only cookies, double-booking prevention, theme toggle | [Live](https://studiospace-client-liard.vercel.app/) · [Code](https://github.com/taminulislam27/studiospace-client) |
 
-## 🧠 Competitive Programming 
+## 🛠️ Tech Stack
 
-<!-- ![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=BitClouda) -->
+<div align="center">
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/taminul" alt="LeetCode Stats" />
-</p>
+| Area | Tools |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,js,ts" alt="C, C++, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="HTML, CSS, React, Next.js, Tailwind CSS" /> |
+| **Backend and Database** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vercel" alt="Git, GitHub, Vercel" /> |
 
-## 🍛 CodeChef
+**Also:** BetterAuth · JWT · Stripe · shadcn/ui · DaisyUI
 
-<p align="center">
-  <a href="https://www.codechef.com/users/taminul">
-    <img src="https://img.shields.io/badge/CodeChef-taminul-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-</p>
+</div>
 
-<p align="center">
-   Max Rating:: 1400+ | 2★
-</p>
+## 🧠 Competitive Programming
 
-## 🚀 Competition Participation
+<div align="center">
 
-I actively participate in national and intra- and inter-university programming contests, focusing on data structures, algorithms, problem-solving, and teamwork.
+<img src="https://img.shields.io/badge/Problems%20Solved-1000%2B-4fd1c5?style=for-the-badge" alt="1000+ problems solved" />
+<a href="https://www.codechef.com/users/taminul"><img src="https://img.shields.io/badge/CodeChef-2★%20(1400%2B)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 2 star" /></a>
+<a href="https://codeforces.com/profile/BitClouda"><img src="https://img.shields.io/badge/Codeforces-BitClouda-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile" /></a>
+<a href="https://leetcode.com/u/taminul/"><img src="https://img.shields.io/badge/LeetCode-taminul-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 
----
+<br /><br />
+
+<img src="https://leetcard.jacoblin.cool/taminul?theme=dark" alt="LeetCode stats" />
+
+| Contest | Organizer | Team | Result | Date |
+|:--|:--|:--|:--|:--|
+| ICPC Preliminary | National | BU_Flames | [288th](https://icpc-dhaka-2026-preli-standings.netlify.app/) | Oct 2026 |
+| BU IUPC'26 | Programming Club BUCSE | Individual | 13th | Feb 2026 |
+| ICPC Preliminary | National | BU_Titans | Participant | Nov 2025 |
+
+</div>
 
 ## 💼 Experience
 
-### 💻 Professional Experience
-
 | Position | Organization | Type | Duration |
-|:---|:---|:---|:---|
-| Web Developer | [BU RADIO](#) · Barishal University | Part-time | Dec 2026 – Present |
-| Web Developer Intern | TechWave Developers | Internship · Remote | Nov 2026 – Jan 2027 |
-| Instructor Superior | [Kishor Coder](#) | Part-time | Nov 2026 – Present |
-| Jr. Coding Instructor | [Kishor Coder](#) | Internship | Jul 2026 – Nov 2026 |
+|:--|:--|:--|:--|
+| **Web Developer** | BU RADIO, University of Barishal | Part-time · Hybrid | Dec 2026 – Present |
+| **Web Developer Intern** | TechWave Developers | Internship · Remote | Nov 2026 – Jan 2027 |
+| **Instructor Superior** | Kishor Coder | Part-time · Remote | Nov 2026 – Present |
+| **Jr. Coding Instructor** | Kishor Coder | Internship | Jul 2026 – Nov 2026 |
 
 <details>
-<summary><b>📌 Role Details</b></summary>
+<summary><b>View role details</b></summary>
+<br />
 
-**1. Web Developer — BU RADIO**
-
-*Part-time · Barishal, Bangladesh · Hybrid*
-
-- Contributing to the web development of BU RADIO, Barishal University's pioneering student-run campus radio.
-- Working on strengthening its digital presence and supporting the mission of connecting the BU community through student success stories, interviews, cultural programs, and university activities.
-- Working with the MERN Stack and Responsive Web Design.
-
-**2. Web Developer Intern — TechWave Developers**
-
-*Internship · Remote · Nov 2026 – Jan 2027*
-
-- Building and supporting web development tasks.
-- Completing hands-on assignments and projects.
-- Participating in technical training and mentorship sessions.
-- Following team guidelines and delivery standards.
-
-**3. Instructor Superior — Kishor Coder**
-
-*Part-time · Chattogram, Bangladesh · Remote*
-
-- Supporting educational activities and instructional initiatives.
-- Hosting educational events and contributing to a collaborative learning environment.
-
-**4. Jr. Coding Instructor — Kishor Coder**
-
-*Internship · Logic Team · Jul 2026 – Nov 2026*
-
-- Created engaging educational content to help young learners develop logical thinking and problem-solving skills through programming.
-- Collaborated with the Logic Team to deliver clear, beginner-friendly learning experiences.
+- **BU RADIO:** Developing the web presence of the university's student-run campus radio with the MERN stack and responsive design.
+- **TechWave Developers:** Working on web development tasks and projects, with technical training and mentorship.
+- **Instructor Superior:** Supporting instructional initiatives and hosting educational events.
+- **Jr. Coding Instructor:** Created beginner-friendly content that builds logical thinking and problem-solving in young learners.
 
 </details>
 
----
+## 🏆 Awards
 
+| Award | Program | Organizer | Year |
+|:--|:--|:--|:--|
+| Best Performer (Top 1%) | Phitronista'25 | Phitron | 2025 |
+| Batch Winner (Top 1%) | Academic Problem-Solving Hackathon 1.0 | OneByZero Edu | 2026 |
+| Excellent Leader of June'25 | Campus Ambassador'25 | Shohoj Coding | 2025 |
 
-## 🧠 Contest Highlights
+## 🌟 Leadership
 
-<div align="center">
+| Role | Organization | Since |
+|:--|:--|:--|
+| Campus Ambassador | Phitron | Dec 2025 |
+| Campus Ambassador | Shohoj Coding | Jun 2025 |
+| Joint R&D Secretary | Barishal University IT Society | Nov 2025 |
+| Associate IT Executive | Barishal University Science Club | Jan 2026 |
 
-| Competition | Organizer | Team | Achievement | Date |
-|-------------|-----------|------|-------------|------|
-| ICPC Preli | National | BU_Titans | 🥉 | Nov 2025 |
-| BU IUPC'26 | Programming Club BUCSE | Individual | 🥉 13th | Feb 2026 |
-| ICPC Preli | National | BU_Flames | 🥉 [288th]([url](https://icpc-dhaka-2026-preli-standings.netlify.app/)) | Oct 2026 |
+## ✍️ Writing
 
-</div>
+- [কোডের অক্ষরে লেখা এক স্বপ্নের গল্প](https://www.facebook.com/share/p/1AYmEs6ZXN/) · Facebook
+- [আমি কোড লিখি, কিন্তু প্রবলেম সল্ভ করতে পারি না…](https://medium.com/@taminulislam27/%E0%A6%86%E0%A6%AE%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A1-%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%81-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B2%E0%A7%87%E0%A6%AE-%E0%A6%B8%E0%A6%B2%E0%A7%8D%E0%A6%AD-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%A8%E0%A6%BE-a1d7e924cd61) · Medium
+- [2045 CLASSROOM: ২০৪৫ সালের একটি স্কুল](https://medium.com/@taminulislam27/2045-classroom-%E0%A7%A8%E0%A7%A6%E0%A7%AA%E0%A7%AB-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2-0dc90147d339) · Medium
 
-## ✍️ Read My Blogs on [ Medium, Facebook ]
-
----
-<div align="center">
-
-| Blog Name                                                   | Platform  | Link |
-|------------------------------------------------------------|----------|------|
-| কোডের অক্ষরে লেখা এক স্বপ্নের গল্প               | Facebook   | 👉 [Read](https://www.facebook.com/share/p/1AYmEs6ZXN/) |
-| আমি কোড লিখি, কিন্তু প্রবলেম সল্ভ করতে পারি না…      | Medium   | 👉 [Read](https://medium.com/@taminulislam27/%E0%A6%86%E0%A6%AE%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A1-%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%81-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%B2%E0%A7%87%E0%A6%AE-%E0%A6%B8%E0%A6%B2%E0%A7%8D%E0%A6%AD-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%A8%E0%A6%BE-a1d7e924cd61) |
-| 2045 CLASSROOM — ২০৪৫ সালের একটি স্কুল | Medium | 👉 [Read](https://medium.com/@taminulislam27/2045-classroom-%E0%A7%A8%E0%A7%A6%E0%A7%AA%E0%A7%AB-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2-0dc90147d339) |
-
-</div>
-
-## 🌟 Extra-Curricular Activities & Leadership
-
-Actively involved in campus leadership, community building, and student advocacy through multiple Campus Ambassador and Associate roles.
-
----
-
-| Role               | Organization                          | Duration              | Responsibilities & Impact                                                                 | Skills                                      |
-|--------------------|----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------|---------------------------------------------|
-| Campus Ambassador  | Phitron                               | Dec 2025 – Present    | Promoted programming culture, organized workshops, and guided students in coding.         | Leadership · Teamwork · Management · Networking |
-| Campus Ambassador  | Shohoj Coding                               | Jun 2025 – Present    | Coordinated student activities and communication.                        | Team Leadership · Corporate Communication · Teamwork |
-| Joint R&D Secretary  | Barishal University IT Society   | Nov 2025 – Present    | Coordinated student activities and communication.    | Leadership · Teamwork |
-| Associate IT Executive  | Barishal University Science Club | Jan 2026 – Present    | Coordinated student activities and communication.    | Leadership · Teamwork |
-
-<p align="left">
-    
-<img src="https://img.shields.io/badge/Campus%20Ambassador-Phitron-brown?style=for-the-badge&logo=codechef&logoColor=white" />
-<img src="https://img.shields.io/badge/Campus%20Ambassador-Sohoj%20Coding%2B-orange?style=for-the-badge&logo=hackerrank&logoColor=white" />
-<img src="https://img.shields.io/badge/BU%20IT%20Society-Joint%20R%26D%20Secretary-blue?style=for-the-badge&logo=googleclassroom&logoColor=white" />
-<img src="https://img.shields.io/badge/BU%20Science%20Club-Associate%20IT%20Executive-pink?style=for-the-badge&logo=googleclassroom&logoColor=white" />
-
-</p>
-
-
-## 🏆 Awards & Achievements
-
-Recognition earned through competitive programming, leadership, and academic performance.
-
-| Achievement | Event / Program | Organizer | Position | Year |
-|-------------|------------------|-----------|----------|------|
-| Best Performer | Phitronista’25 | Phitron | 🏆 Top 1% | 2025 |
-| Excellent Leader of June'25 | Campus Ambassador'25 | Shohoj Coding | 🏅 | June 2025 |
-| 2★ Coder | Competitive Programming | CodeChef | 🏅 | 2025 |
-| Batch Winner | Academic Problem-Solving Hackathon 1.0 | OneByZero Edu | 🏆 Top 1% | April 2026 |
-| Solved 1K+ Problems | Self-driven | CP Platforms (CF, CC, LC) | 🎯 Milestone | Ongoing |
-
-<p align="left">
-
-<img src="https://img.shields.io/badge/Phitronista'25-Best%20Performer-success?style=for-the-badge&logo=trophy&logoColor=white" />
-<img src="https://img.shields.io/badge/Shohoj%20Coding-Amazing%20Leader-blueviolet?style=for-the-badge&logo=star&logoColor=white" />
-<img src="https://img.shields.io/badge/CodeChef-2★%20Coder-brown?style=for-the-badge&logo=codechef&logoColor=white" />
-<img src="https://img.shields.io/badge/Problem%20Solved-950%2B-orange?style=for-the-badge&logo=hackerrank&logoColor=white" />
-
-</p>
-
-## 📊 GitHub Stats:
-
-<p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/taminulislam27/taminulislam27/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img height="180" src="https://raw.githubusercontent.com/taminulislam27/taminulislam27/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=taminulislam27&theme=tokyonight-duo" alt="GitHub Streak" />
-  </a>
-</p>
-
-  <br>
-<div align="center">
-    <img src="https://github.com/taminulislam27/taminulislam27/blob/main/dist/taminulislam27.svg" alt="Snake animation" />
-</div>
-
-  <br/><br/><br/>
-</div>
+## 📊 GitHub Stats
 
 <div align="center">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=taminulislam27.taminulislam27" alt="Visitor Count" />
+
+<img height="180" src="https://raw.githubusercontent.com/taminulislam27/taminulislam27/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/taminulislam27/taminulislam27/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=taminulislam27&theme=tokyonight-duo" alt="GitHub streak" />
+
+<img src="https://github.com/taminulislam27/taminulislam27/blob/main/dist/taminulislam27.svg" alt="Contribution snake animation" />
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=taminulislam27.taminulislam27" alt="Visitor count" />
+
 </div>

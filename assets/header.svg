@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Taminul Islam, MERN stack developer and competitive programmer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient><clipPath id="c"><rect width="1000" height="280" rx="18"/></clipPath></defs>
+<style>
+.w{animation:wave 12s linear infinite}.w2{animation:wave 19s linear infinite}
+@keyframes wave{to{transform:translateX(-1000px)}}
+.l{animation:cycle 9s infinite;opacity:0}.l1{opacity:1}.l2{animation-delay:3s}.l3{animation-delay:6s}
+.l1{animation-delay:0s}
+@keyframes cycle{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l2,.l3{opacity:0}}
+</style>
+<g clip-path="url(#c)"><rect width="1000" height="280" fill="url(#g)"/>
+<path class="w" fill="#4fd1c5" opacity=".18" d="M0 225 Q250 185 500 225 T1000 225 T1500 225 T2000 225 V280 H0Z"/>
+<path class="w2" fill="#4fd1c5" opacity=".28" d="M0 245 Q250 275 500 245 T1000 245 T1500 245 T2000 245 V280 H0Z"/>
+<g text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<text x="500" y="100" font-size="58" font-weight="700" fill="#ffffff">Taminul Islam</text>
+<text x="500" y="140" font-size="20" fill="#cbd5e1">CSE Student · MERN Stack Developer · Competitive Programmer</text>
+<g font-size="22" fill="#4fd1c5" font-family="'Fira Code',Consolas,monospace">
+<text class="l l1" x="500" y="188">Building with Next.js and TypeScript</text>
+<text class="l l2" x="500" y="188">1,000+ problems solved</text>
+<text class="l l3" x="500" y="188">Open to internships and collaboration</text>
+</g></g></g></svg>
