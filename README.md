@@ -55,6 +55,56 @@ I actively participate in national and intra- and inter-university programming c
 
 ---
 
+## 💼 Experience
+
+### 💻 Professional Experience
+
+| Position | Organization | Type | Duration |
+|:---|:---|:---|:---|
+| Web Developer | [BU RADIO](#) · Barishal University | Part-time | Dec 2026 – Present |
+| Web Developer Intern | TechWave Developers | Internship · Remote | Nov 2026 – Jan 2027 |
+| Instructor Superior | [Kishor Coder](#) | Part-time | Nov 2026 – Present |
+| Jr. Coding Instructor | [Kishor Coder](#) | Internship | Jul 2026 – Nov 2026 |
+
+<details>
+<summary><b>📌 Role Details</b></summary>
+
+**1. Web Developer — BU RADIO**
+
+*Part-time · Barishal, Bangladesh · Hybrid*
+
+- Contributing to the web development of BU RADIO, Barishal University's pioneering student-run campus radio.
+- Working on strengthening its digital presence and supporting the mission of connecting the BU community through student success stories, interviews, cultural programs, and university activities.
+- Working with the MERN Stack and Responsive Web Design.
+
+**2. Web Developer Intern — TechWave Developers**
+
+*Internship · Remote · Nov 2026 – Jan 2027*
+
+- Building and supporting web development tasks.
+- Completing hands-on assignments and projects.
+- Participating in technical training and mentorship sessions.
+- Following team guidelines and delivery standards.
+
+**3. Instructor Superior — Kishor Coder**
+
+*Part-time · Chattogram, Bangladesh · Remote*
+
+- Supporting educational activities and instructional initiatives.
+- Hosting educational events and contributing to a collaborative learning environment.
+
+**4. Jr. Coding Instructor — Kishor Coder**
+
+*Internship · Logic Team · Jul 2026 – Nov 2026*
+
+- Created engaging educational content to help young learners develop logical thinking and problem-solving skills through programming.
+- Collaborated with the Logic Team to deliver clear, beginner-friendly learning experiences.
+
+</details>
+
+---
+
+
 ## 🧠 Contest Highlights
 
 <div align="center">
