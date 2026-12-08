@@ -3,6 +3,8 @@
 <img src="./assets/header.svg" width="100%" alt="Taminul Islam, MERN stack developer and competitive programmer" />
 
 <a href="https://linkedin.com/in/md-taminul-islam-bu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://drive.google.com/file/d/1jI1NmdzgDkCR1Mt2BV4WqR3RwkMYQT5M/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-0F9D58?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<a href="https://dev-taminul.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:taminulislam27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://x.com/Md_taminul"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://medium.com/@taminulislam27"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -13,6 +15,7 @@
 ## 👨‍💻 About Me
 
 I'm a Computer Science & Engineering student at the **University of Barishal**. I build responsive full-stack web apps with the **MERN stack and Next.js**, solve problems in **C/C++**, and help other students grow in tech.
+Looking for a MERN / Next.js developer internship, remote or in Bangladesh. Reach me at taminulislam27@gmail.com.
 
 ## 🚀 Featured Projects
 
